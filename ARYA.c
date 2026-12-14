@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-	int roll_no;
+	int roll_no,marks;
 	float percentile;
 	char name,branch;
 	printf ("Enter student's name:\n");
